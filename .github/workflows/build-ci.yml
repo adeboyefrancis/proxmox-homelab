@@ -3,16 +3,16 @@ name: Build CI
 # Triggers on run on Push/PR to the main branch/path patterns, Ad-hoc event such as docs shouldnt trigger a build
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+    paths:
       - "app/**"
       - ".github/workflows/build-ci.yml"
 
   pull_request:
-    branches:
-      - main
-      - "app/**"
-      - ".github/workflows/build-ci.yml"
+    branches: [main]
+    # paths:
+    #   - "app/**"
+    #   - ".github/workflows/build-ci.yml"
 
 # Permissions
 permissions:
